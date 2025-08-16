@@ -1,0 +1,15 @@
+{
+  "name": "ethstorage-trusted-setup-ceremony",
+  "version": "0.1.0",
+  "description": "EthStorage ceremony ready repo for zkLuckyX",
+  "main": "cli/index.js",
+  "bin": {
+    "ethsc": "cli/index.js"
+  },
+  "scripts": {
+    "start": "node cli/index.js"
+  },
+  "author": "zkLuckyX",
+  "license": "MIT",
+  "dependencies": {}
+}
